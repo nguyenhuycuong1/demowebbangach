@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeTile - Gạch Ốp Lát & Vật Liệu Xây Dựng Cao Cấp</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">LuxeTile.</a>
+            <ul class="nav-links">
+                <li><a href="#home">Trang Chủ</a></li>
+                <li><a href="#products">Sản Phẩm</a></li>
+                <li><a href="#about">Về Chúng Tôi</a></li>
+                <li><a href="#projects">Dự Án</a></li>
+                <li><a href="#contact">Liên Hệ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#cart" class="btn-quote">Nhận Báo Giá <span id="quote-count" class="badge hidden">0</span></a>
+                <div class="mobile-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Slider) -->
+    <header id="home" class="hero-slider">
+        <div class="slider-wrapper">
+            <!-- Slide 1 -->
+            <div class="slide active" style="background-image: url('images/hero.png');">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <h1>Nâng Tầm Không Gian Sống <br> Với Gạch Ốp Lát Đẳng Cấp</h1>
+                    <p>Bộ sưu tập Marble 2026 - Sang trọng & Tinh tế.</p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn btn-primary">Xem Ngay</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide" style="background-image: url('images/tile1.png');">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <h1>Khuyến Mãi Mùa Hè <br> Giảm Đến 30%</h1>
+                    <p>Cho các dòng gạch lát nền khổ lớn nhập khẩu.</p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn btn-primary">Săn Deal Ngay</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide" style="background-image: url('images/tile2.png');">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <h1>Gạch Mosaic Nghệ Thuật <br> Điểm Nhấn Độc Đáo</h1>
+                    <p>Tạo nên phong cách riêng cho ngôi nhà của bạn.</p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn btn-primary">Khám Phá</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="prev-slide"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="next-slide"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+        <div class="slider-dots"></div>
+    </header>
+
+    <!-- Categories -->
+    <section class="categories section-padding">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 24px;">
+                <h2>Danh Mục Sản Phẩm</h2>
+                <p>Chúng tôi cung cấp đa dạng các loại vật liệu hoàn thiện.</p>
+            </div>
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="cat-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <h3>Gạch Lát Nền</h3>
+                    <p>Granite, Ceramic, Gạch giả gỗ...</p>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon"><i class="fa-solid fa-border-all"></i></div>
+                    <h3>Gạch Ốp Tường</h3>
+                    <p>Gạch trang trí, Mosaic, Thẻ...</p>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon"><i class="fa-solid fa-trowel-bricks"></i></div>
+                    <h3>Keo & Vật Liệu</h3>
+                    <p>Keo dán gạch, Chà ron, Chống thấm...</p>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon"><i class="fa-solid fa-sink"></i></div>
+                    <h3>Thiết Bị Vệ Sinh</h3>
+                    <p>Bồn cầu, Lavabo, Sen vòi...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products (Slider) -->
+    <section id="products" class="products section-padding bg-light">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 24px;">
+                <h2>Sản Phẩm Nổi Bật & Khuyến Mãi</h2>
+                <p>Những mẫu gạch được ưa chuộng nhất hiện nay.</p>
+            </div>
+
+            <div class="product-slider-container">
+                <button class="prod-prev"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="product-slider-wrapper">
+                    <!-- Products will be rendered here by JS -->
+                    <div class="product-grid" id="featured-products-grid">
+                        <!-- Dynamic Content -->
+                    </div>
+                </div>
+                <button class="prod-next"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+
+            <div class="center-btn">
+                <a href="#" class="btn btn-outline-dark">Xem Tất Cả Sản Phẩm</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="features section-padding">
+        <div class="container feature-container" style="display: flex;">
+            <div class="feature-text">
+                <h2>Tại Sao Chọn LuxeTile?</h2>
+                <p>Chúng tôi cam kết mang đến giá trị thực cho ngôi nhà của bạn.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check-circle"></i> <span>Sản phẩm chính hãng 100%</span></li>
+                    <li><i class="fa-solid fa-check-circle"></i> <span>Mẫu mã đa dạng, cập nhật xu hướng</span></li>
+                    <li><i class="fa-solid fa-check-circle"></i> <span>Tư vấn thiết kế miễn phí</span></li>
+                    <li><i class="fa-solid fa-check-circle"></i> <span>Giao hàng nhanh chóng</span></li>
+                </ul>
+            </div>
+            <div class="feature-image">
+                <img src="images/hero.png" alt="Interior Design">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <h3>LuxeTile.</h3>
+                    <p>Chuyên cung cấp gạch ốp lát và thiết bị vệ sinh cao cấp.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên Hệ</h4>
+                    <p><i class="fa-solid fa-location-dot"></i> 123 Đường 3/2, Q.10, TP.HCM</p>
+                    <p><i class="fa-solid fa-phone"></i> 0909 123 456</p>
+                    <p><i class="fa-solid fa-envelope"></i> contact@luxetile.vn</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Đăng Ký Nhận Tin</h4>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email của bạn...">
+                        <button type="submit">→</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LuxeTile Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast">Đã thêm vào báo giá!</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

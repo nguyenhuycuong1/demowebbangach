@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Sản Phẩm - LuxeTile</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">LuxeTile.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="index.html#products">Sản Phẩm</a></li>
+                <li><a href="index.html#about">Về Chúng Tôi</a></li>
+                <li><a href="index.html#projects">Dự Án</a></li>
+                <li><a href="index.html#contact">Liên Hệ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="cart.html" class="btn-quote">Giỏ Hàng <span id="quote-count" class="badge hidden">0</span></a>
+                <div class="mobile-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container" style="margin-top: 100px;">
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <a href="index.html">Trang chủ</a> / <a href="index.html#products">Sản phẩm</a> / <span
+                id="breadcrumb-name">...</span>
+        </div>
+
+        <div id="product-detail-container" class="product-detail-container">
+            <!-- Left: Gallery -->
+            <div class="detail-gallery">
+                <div class="gallery-main">
+                    <img id="detail-img" src="" alt="Product Image">
+                </div>
+                <!-- Simple thumbnails placeholder logic (using same image for demo) -->
+                <!-- <div class="gallery-thumbs">...</div> -->
+            </div>
+
+            <!-- Right: Info -->
+            <div class="detail-info">
+                <h1 id="detail-name">Loading...</h1>
+                <div class="detail-meta">
+                    <span>Mã SP: SP001</span> | <span>Tình trạng: <span style="color:green">Còn hàng</span></span>
+                </div>
+                <div id="detail-price" class="detail-price">0 đ</div>
+                <p id="detail-desc" style="margin-bottom: 20px;">...</p>
+
+                <div class="quantity-control">
+                    <button class="qty-btn qty-minus">-</button>
+                    <input type="number" id="qty-input" class="qty-input" value="1" min="1">
+                    <button class="qty-btn qty-plus">+</button>
+                </div>
+
+                <div class="detail-actions">
+                    <button id="add-to-cart-btn" class="btn btn-primary" style="width: 100%;">Thêm Vào Báo Giá</button>
+                </div>
+
+                <div class="detail-tabs">
+                    <div class="tab-headers">
+                        <div class="tab-btn active">Thông Số Kỹ Thuật</div>
+                        <div class="tab-btn">Chính Sách</div>
+                    </div>
+                    <div class="tab-content">
+                        <table class="cart-table" style="margin:0">
+                            <tbody id="specs-table">
+                                <!-- Specs populated by JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact / Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 LuxeTile Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast">Đã thêm vào báo giá!</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
